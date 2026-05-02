@@ -1,0 +1,21 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundo azul escuro com arredondamento -->
+  <rect width="200" height="200" fill="#0a0e1a" rx="40"/>
+  
+  <!-- Texto AC branco -->
+  <text 
+    x="100" 
+    y="120" 
+    font-family="Arial, sans-serif" 
+    font-size="90" 
+    font-weight="bold" 
+    fill="#ffffff" 
+    text-anchor="middle" 
+    dominant-baseline="middle"
+  >
+    AC
+  </text>
+  
+  <!-- Teal accent line (da cor da marca) -->
+  <line x1="40" y1="160" x2="160" y2="160" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round"/>
+</svg>

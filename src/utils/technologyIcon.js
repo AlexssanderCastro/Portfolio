@@ -1,0 +1,88 @@
+export const TECHNOLOGY_ICON_MAP = {
+  Java: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg',
+  Python: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg',
+  JavaScript:
+    'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
+  TypeScript:
+    'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg',
+  HTML5: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg',
+  SCSS: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg',
+  React: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
+  Angular: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg',
+  PrimeNG: '/tech-icons/primeng.svg',
+  Spring: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg',
+  Hibernate: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg',
+  'Spring Boot': 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg',
+  'Spring Security': 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg',
+  'JPA/Hibernate': 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg',
+  JWT: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
+  'React Router': 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
+  Axios: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
+  Bootstrap: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg',
+  'React-Bootstrap': 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg',
+  'React Slick': 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
+  H2: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg',
+  Maven: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg',
+  PostgreSQL:
+    'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg',
+  MySQL: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg',
+  MongoDB: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg',
+  Kafka: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg',
+  'Node.js': 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg',
+  Vite: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg',
+  'Chart.js': 'https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/chartdotjs.svg',
+  Docker: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg',
+  Nginx: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg',
+  Apache: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg',
+  'GitHub Actions': 'https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/githubactions.svg',
+  'GitHub Pages': 'https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/githubpages.svg',
+  'Context API': 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
+  Lombok: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg',
+}
+
+export const TECHNOLOGY_DOCS_MAP = {
+  Java: 'https://docs.oracle.com/en/java/',
+  Python: 'https://docs.python.org/3/',
+  JavaScript: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/',
+  TypeScript: 'https://www.typescriptlang.org/docs/',
+  HTML5: 'https://developer.mozilla.org/en-US/docs/Web/HTML/',
+  SCSS: 'https://sass-lang.com/documentation',
+  React: 'https://react.dev/',
+  Angular: 'https://angular.io/docs',
+  PrimeNG: 'https://primeng.org/setup',
+  Spring: 'https://spring.io/projects/spring-framework',
+  Hibernate: 'https://hibernate.org/orm/documentation/',
+  'Spring Boot': 'https://spring.io/projects/spring-boot',
+  'Spring Security': 'https://spring.io/projects/spring-security',
+  'JPA/Hibernate': 'https://hibernate.org/orm/documentation/',
+  JWT: 'https://jwt.io/introduction',
+  'React Router': 'https://reactrouter.com/',
+  Axios: 'https://axios-http.com/docs/intro',
+  Bootstrap: 'https://getbootstrap.com/docs/5.0/',
+  'React-Bootstrap': 'https://react-bootstrap.github.io/',
+  'React Slick': 'https://react-slick.neostack.com/',
+  H2: 'https://www.h2database.com/html/main.html',
+  Maven: 'https://maven.apache.org/guides/',
+  PostgreSQL: 'https://www.postgresql.org/docs/',
+  MySQL: 'https://dev.mysql.com/doc/',
+  MongoDB: 'https://docs.mongodb.com/',
+  Kafka: 'https://kafka.apache.org/documentation/',
+  'Node.js': 'https://nodejs.org/en/docs/',
+  Vite: 'https://vitejs.dev/guide/',
+  'Chart.js': 'https://www.chartjs.org/docs/latest/',
+  Docker: 'https://docs.docker.com/',
+  Nginx: 'https://nginx.org/en/docs/',
+  Apache: 'https://httpd.apache.org/docs/',
+  'GitHub Actions': 'https://docs.github.com/en/actions',
+  'GitHub Pages': 'https://docs.github.com/en/pages',
+  'Context API': 'https://react.dev/reference/react/useContext',
+  Lombok: 'https://projectlombok.org/setup/overview',
+}
+
+export function getTechnologyIcon(technologyName) {
+  return TECHNOLOGY_ICON_MAP[technologyName] ?? null
+}
+
+export function getTechnologyDocUrl(technologyName) {
+  return TECHNOLOGY_DOCS_MAP[technologyName] ?? null
+}
